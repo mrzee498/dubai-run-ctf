@@ -1,0 +1,28 @@
+📁 ZAYED UNIVERSITY LOGO PLACEHOLDER
+
+To add the official Zayed University logo:
+
+1. Download the official ZU logo from:
+   - https://www.zu.ac.ae
+   - https://iconape.com/zayed-university-logo-icon-svg-png.html
+   - Contact ZU Communications Department
+
+2. Save the logo file as: zu-logo.png
+   (PNG format with transparent background recommended)
+
+3. Place it in this directory: /frontend/public/
+
+4. The logo will automatically appear in:
+   - Login screen
+   - Main header  
+   - Footer
+
+Current setup uses "zu-logo.png" - just replace this file!
+
+Recommended specifications:
+- Format: PNG or SVG
+- Size: 500x500px or higher
+- Background: Transparent
+- Colors: Official ZU gold/bronze
+
+For detailed instructions, see: LOGO_INSTRUCTIONS.md
